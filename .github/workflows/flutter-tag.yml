@@ -14,9 +14,7 @@ permissions:
 
 jobs:
   run-flutter-tag-build:
-    uses: ./.github/workflows/flutter-build.yml
-    secrets: inherit
+    uses: ./.github/workflows/flutter-windows-x64.yml
     with:
-      upload-artifact: true
-      upload-tag: ${{ github.ref_name }}
-      publish-update-metadata: ${{ github.repository == 'rustdesk/rustdesk' }}
+      publish_release: true
+      upload_tag: ${{ github.ref_name }}
